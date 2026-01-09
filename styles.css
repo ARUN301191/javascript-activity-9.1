@@ -1,0 +1,83 @@
+body {
+  background-color: #eeeeee;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+input {
+  margin: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 200px;
+  padding: 0.50rem;
+}
+
+#taskList {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  margin-top: 10px;
+  max-width: 400px;
+  width: 90%;
+}
+
+#taskList li {
+  background: white;
+  margin-bottom: 8px;
+  padding: 10px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+}
+
+#taskList li button {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#taskList li button:hover {
+  background-color: darkred;
+}
+
+#addImageButton {
+  padding: 1rem;
+  border-radius: 1rem;
+  cursor: pointer;
+  background-color: #fff;
+}
+#addImageButton:hover {
+  background-color: rgb(244, 164, 255);
+}
+
+.remove-button {
+  padding: 1rem;
+  border-radius: 1rem;
+  cursor: pointer;
+  background-color: #fff;
+  margin-top: 10px;
+  margin-left: 10px;
+}
+.remove-button:hover {
+  background-color: red;
+}
+
+#imageInput {
+  width: 200px;
+  padding: 8px;
+}
+
+#gallery img {
+  width: 25%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-top: 10px;
+}
